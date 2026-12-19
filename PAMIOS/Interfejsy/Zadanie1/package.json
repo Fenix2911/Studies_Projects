@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "dependencies": {
     "@expo/ui": "~56.0.16",
-    "expo": "~56.0.9",
+    "expo": "~56.0.24",
     "expo-constants": "~56.0.17",
     "expo-device": "~56.0.4",
     "expo-font": "~56.0.5",
@@ -39,5 +39,19 @@
     "web": "expo start --web",
     "lint": "expo lint"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "zod": "^4.6.7",
+    "glob@13": "^14.0.9",
+    "minimatch@9": "^11.0.19",
+    "minimatch@10": "^11.0.19",
+    "ws@6": "^6.2.9",
+    "semver@7": "^7.8.6",
+    "postcss": "^8.5.35",
+    "brace-expansion@1": "^1.1.22",
+    "tar": "^8.1.10",
+    "@react-native/virtualized-lists": {
+      "react-native": "0.85.3"
+    }
+  }
 }
