@@ -15,7 +15,7 @@
     "@react-navigation/bottom-tabs": "^7.15.5",
     "@react-navigation/elements": "^2.9.10",
     "@react-navigation/native": "^7.1.33",
-    "expo": "~55.0.26",
+    "expo": "~55.0.32",
     "expo-constants": "~55.0.16",
     "expo-device": "~55.0.17",
     "expo-font": "~55.0.8",
@@ -42,5 +42,19 @@
     "@types/react": "~19.2.2",
     "typescript": "~5.9.2"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "zod": "^4.6.7",
+    "glob@13": "^14.0.9",
+    "minimatch@9": "^11.0.19",
+    "minimatch@10": "^11.0.19",
+    "ws@6": "^6.2.9",
+    "semver@7": "^7.8.6",
+    "postcss": "^8.5.35",
+    "brace-expansion@1": "^1.1.22",
+    "tar": "^8.1.10",
+    "@react-native/virtualized-lists": {
+      "react-native": "0.83.6"
+    }
+  }
 }
